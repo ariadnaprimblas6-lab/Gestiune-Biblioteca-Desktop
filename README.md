@@ -46,3 +46,4 @@ Realizat în cadrul proiectului CEITI.
 ## Actualizare proiect
 
 Prototipul interactiv și diagrama UML au fost adăugate în repository.
+Prototipul interactiv și diagrama UML au fost adăugate în repository.
