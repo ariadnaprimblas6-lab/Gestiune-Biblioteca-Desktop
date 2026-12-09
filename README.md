@@ -43,3 +43,6 @@ Diagrama Use Case prezintă actorii Bibliotecar, Administrator și Cititor și a
 ## 7. Autor
 
 Realizat în cadrul proiectului CEITI.
+## Actualizare proiect
+
+Prototipul interactiv și diagrama UML au fost adăugate în repository.
